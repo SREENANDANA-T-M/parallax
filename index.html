@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voyage Vista | Explore the World</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+*{margin:0; padding:0; box-sizing:border-box;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  color:#fff;
+  background:#000;
+  overflow-x:hidden;
+}
+
+/* Header */
+header{
+  position:fixed;
+  top:0; left:0; width:100%;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(8px);
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:10;
+}
+header h1{
+  color:#ffcc00;
+  font-size:1.4rem;
+  letter-spacing:1px;
+}
+nav a{
+  color:#fff;
+  margin-left:25px;
+  text-decoration:none;
+  font-weight:500;
+  transition:color .3s;
+}
+nav a:hover{color:#ffcc00;}
+
+/* Parallax Sections */
+.parallax{
+  position:relative;
+  height:100vh;
+  background-position:center;
+  background-size:cover;
+  background-attachment:fixed;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+.parallax::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+}
+.parallax .inner{
+  position:relative;
+  z-index:1;
+  padding:0 20px;
+}
+.parallax h2{
+  font-size:3rem;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+.parallax p{
+  font-size:1.2rem;
+  opacity:0.9;
+}
+
+/* Normal Content Section */
+section{
+  background:#111;
+  padding:80px 20px;
+  text-align:center;
+}
+section h2{
+  color:#ffcc00;
+  font-size:2rem;
+  margin-bottom:20px;
+}
+section p{
+  max-width:800px;
+  margin:0 auto;
+  color:#ddd;
+  line-height:1.7;
+  font-weight:300;
+}
+
+
+.hero{background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80');}
+.mountain{background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80');}
+.city{background-image:url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1600&q=80');}
+.desert{background-image:url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=80');}
+.aurora{background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80');}
+
+.desert::before{
+  background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.6));
+}
+
+
+.city::after{
+  content:'';
+  position:absolute;
+  inset:-10%;
+  background:inherit;
+  background-attachment:fixed;
+  background-position:center;
+  background-size:110%;
+  z-index:0;
+  opacity:.5;
+}
+
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 28px;
+  background:#ffcc00;
+  color:#000;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  transition:background .3s;
+}
+.btn:hover{background:#e5b800;}
+
+/* Footer */
+footer{
+  background:#000;
+  padding:40px 20px;
+  text-align:center;
+  color:#888;
+  font-size:.9rem;
+}
+
+@media (max-width:768px){
+  .parallax h2{font-size:2rem;}
+  section h2{font-size:1.6rem;}
+  .parallax{background-attachment:scroll;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Voyage Vista</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#journey">Journey</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero Parallax -->
+<div id="home" class="parallax hero">
+  <div class="inner">
+    <h2>Explore the World</h2>
+    <p>Every journey begins with a single step toward the unknown</p>
+    <a href="#journey" class="btn">Start Adventure</a>
+  </div>
+</div>
+
+<!-- Section -->
+<section id="journey">
+  <h2>Your Journey Awaits</h2>
+  <p>Travel far, travel wide, and travel deeply. From sunrise peaks to city lights, Voyage Vista curates experiences that awaken your senses. Let our experts craft your adventure, blending culture, comfort, and curiosity into every itinerary.</p>
+</section>
+
+<!-- Parallax 2 -->
+<div class="parallax mountain">
+  <div class="inner">
+    <h2>Majestic Peaks</h2>
+    <p>Touch the clouds and feel the heartbeat of the mountains</p>
+  </div>
+</div>
+
+<section>
+  <h2>Adventure in Motion</h2>
+  <p>Whether it's hiking the Andes or skiing through Swiss valleys, our mountain escapes promise both thrill and tranquility. Connect with nature at its purest form.</p>
+</section>
+
+<!-- Parallax 3 -->
+<div class="parallax city">
+  <div class="inner">
+    <h2>Urban Adventures</h2>
+    <p>Experience culture, rhythm, and energy in every skyline</p>
+  </div>
+</div>
+
+<section id="destinations">
+  <h2>Top Destinations</h2>
+  <p>🌴 Bali · 🇨🇭 Zurich · 🇯🇵 Kyoto · 🇮🇸 Reykjavik · 🇨🇦 Banff · 🇪🇸 Barcelona</p>
+</section>
+
+<!-- Parallax 4 -->
+<div class="parallax desert">
+  <div class="inner">
+    <h2>Golden Deserts</h2>
+    <p>Ride through endless dunes under glowing sunsets</p>
+  </div>
+</div>
+
+<section>
+  <h2>Moments Beyond Time</h2>
+  <p>From desert safaris to nights under auroras, every trip is an encounter with wonder. Step into a story that only travel can tell.</p>
+</section>
+
+<!-- Parallax 5 -->
+<div class="parallax aurora">
+  <div class="inner">
+    <h2>Chase the Lights</h2>
+    <p>Witness the northern skies paint your dreams</p>
+    <a href="#contact" class="btn">Plan Your Trip</a>
+  </div>
+</div>
+
+<footer id="contact">
+  <p>📍 Voyage Vista, India</p>
+  <p>📧 hello@voyagevista.com</p>
+  <p>© 2025 Voyage Vista. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
